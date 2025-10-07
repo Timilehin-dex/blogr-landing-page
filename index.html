@@ -37,16 +37,28 @@
     <!--  -->
     <div>
       <div
-        class="relative md:bg-gradient-to-r from-[hsl(13,100%,72%)] to-[hsl(353,100%,62%)] bg-gradient-to-b rounded-bl-[80px] h-[90vh] lg:h-[60vh] overflow-hidden"
+        class="relative md:bg-gradient-to-r bg-gradient-to-b from-[hsl(13,100%,72%)] to-[hsl(353,100%,62%)] rounded-bl-[80px] h-[90vh] lg:h-[70vh] overflow-hidden"
       >
         <div
-          class="absolute -left-[330px] -top-[230px] md:-top-[500px] md:-right-[600px] lg:-top-[900px] lg:-right-[800px]"
+          class="absolute inset-0 invisible lg:visible lg:-top-[1350px] lg:-left-[450px]"
         >
-          <img
-            class="hidden md:block"
-            src="images/bg-pattern-intro-desktop.svg"
-            alt=""
-          />
+          <svg xmlns="http://www.w3.org/2000/svg" width="3175" height="3174">
+            <defs>
+              <linearGradient id="a" x1=".639%" x2="99.361%" y1="0%" y2="100%">
+                <stop offset="0%" stop-color="#FF8F71" />
+                <stop offset="100%" stop-color="#FF3E55" />
+              </linearGradient>
+            </defs>
+            <path
+              fill="url(#a)"
+              fill-rule="evenodd"
+              d="M1973.15 1193.185v788.41h-786.766v-688.41c0-55.228 44.772-100 100-100h686.767zm-1310.445-1.171c217.26 0 393.383 176.124 393.383 393.383v1.645c0 217.26-176.123 393.383-393.383 393.383S269.322 1804.3 269.322 1587.042v-1.645c0-217.26 176.124-393.383 393.383-393.383zm392.212-926.418v688.41c0 55.23-44.771 100-100 100H268.151v-788.41h786.766zm918.234 0v788.41h-686.767c-55.228 0-100-44.771-100-100v-688.41h786.767z"
+              transform="rotate(22 162.072 2556.164)"
+            />
+          </svg>
+        </div>
+        
+        <div class="absolute inset-0 visible lg:invisible -top-[250px] -left-[340px] md:-left-[250px]">
           <svg
             width="1324"
             height="1323"
@@ -291,7 +303,7 @@
     <div class="overflow-hidden my-16 mx-8 md:mx-0">
       <div class="grid md:grid-cols-2 items-center">
         <div
-          class="max-w-xl md:pr-5 mx-auto order-2 md:order-1 text-center md:text-start mb-28 md:mb-0 md:not-[]:ml-8 xl:ml-28"
+          class="max-w-xl md:pr-5 mx-auto order-2 md:order-1 text-center md:text-start mb-28 md:mb-0 md:ml-8 xl:ml-28"
         >
           <div class="md:text-right mb-20 md:-mr-40 text-4xl">
             <h1 class="text-[hsl(208,49%,24%)] font-semibold">
@@ -344,7 +356,9 @@
       <div
         class="bg-gradient-to-r from-[hsl(237,17%,21%)] to-[hsl(237,23%,31%)] overflow-hidden h-[80vh] md:h-[410px] rounded-bl-[80px] rounded-tr-[80px]"
       >
-        <div class="relative -top-[100px] md:-top-[350px] lg:-top-[500px] md:-left-[215px]">
+        <div
+          class="relative -top-[100px] md:-top-[350px] lg:-top-[500px] md:-left-[215px]"
+        >
           <img src="images/bg-pattern-circles.svg" alt="" />
         </div>
       </div>
@@ -381,7 +395,9 @@
           alt=""
         />
       </div>
-      <div class="max-w-xl md:pr-5 text-center md:text-start mt-10 md:mt-0 md:mr-8 xl:mr-0">
+      <div
+        class="max-w-xl md:pr-5 text-center md:text-start mt-10 md:mt-0 md:mr-8 xl:mr-0"
+      >
         <h1 class="text-[hsl(208,49%,24%)] mb-7 text-3xl font-semibold">
           Free, open, simple
         </h1>
@@ -456,7 +472,7 @@
         >Frontend Mentor</a
       >. Coded by <a href="#">Olusoyemi Oluwatimilehin</a>.
     </div>
-<!-- mobile mav -->
+    <!-- mobile mav -->
     <section class="hidden" id="mobileMenu">
       <div class="absolute inset-0 top-32 mx-8">
         <div
@@ -545,7 +561,7 @@
           arrow.classList.toggle("rotate-180");
         });
       });
-      // 
+      //
       function toggleNav() {
         const hamburger = document.getElementById("hamburger");
         const closeIcon = document.getElementById("closeIcon");
