@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | [Blogr]</title>
+    <link rel="stylesheet" href="output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1"
+      type="module"
+    ></script>
+  </head>
+  <body class="overflow-x-hidden font-[Overpass]">
+    <!--  -->
+    <div>
+      <div
+        class="relative md:bg-gradient-to-r from-[hsl(13,100%,72%)] to-[hsl(353,100%,62%)] bg-gradient-to-b rounded-bl-[80px] h-[90vh] lg:h-[60vh] overflow-hidden"
+      >
+        <div
+          class="absolute -left-[330px] -top-[230px] md:-top-[500px] md:-right-[600px] lg:-top-[900px] lg:-right-[800px]"
+        >
+          <img
+            class="hidden md:block"
+            src="images/bg-pattern-intro-desktop.svg"
+            alt=""
+          />
+          <svg
+            width="1324"
+            height="1323"
+            viewBox="0 0 1324 1323"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <linearGradient x1=".695%" y1="0%" x2="99.305%" y2="100%" id="a">
+                <stop stop-color="#FF8F71" offset="0%" />
+                <stop stop-color="#FF3E55" offset="100%" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M821.895188,497.739327 L821.895188,825.739327 L493.895188,825.739327 L493.895188,597.739327 C493.895188,542.510852 538.666713,497.739327 593.895188,497.739327 L821.895188,497.739327 Z M276.655938,496.460979 C367.230637,496.460979 440.655938,569.88628 440.655938,660.460979 C440.655938,751.035678 367.230637,824.460979 276.655938,824.460979 C186.081239,824.460979 112.655938,751.035678 112.655938,660.460979 C112.655938,569.88628 186.081239,496.460979 276.655938,496.460979 Z M822.227687,111.489551 L822.227687,439.489551 L594.227687,439.489551 C538.999212,439.489551 494.227687,394.718026 494.227687,339.489551 L494.227687,339.489551 L494.227687,111.489551 L822.227687,111.489551 Z M440.061253,110.58581 L440.061253,338.58581 C440.061253,393.814285 395.289728,438.58581 340.061253,438.58581 L112.061253,438.58581 L112.061253,110.58581 L440.061253,110.58581 Z"
+              transform="rotate(22 67.652 1066.199)"
+              fill="url(#a)"
+              fill-rule="evenodd"
+            />
+          </svg>
+        </div>
+        <!--  -->
+        <div class="relative">
+          <div class="text-white max-w-6xl mx-8 xl:mx-auto pt-14 pb-20">
+            <div
+              class="flex justify-between items-center mb-32 md:mb-20 font-[Ubuntu]"
+            >
+              <div class="flex items-center">
+                <img class="mr-16" src="images/logo.svg" alt="" />
+                <nav class="hidden lg:block">
+                  <ul class="flex space-x-8">
+                    <li>
+                      <el-dropdown>
+                        <button
+                          class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
+                        >
+                          Product
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="10"
+                            height="7"
+                          >
+                            <path
+                              fill="none"
+                              stroke="#FFF"
+                              stroke-width="2"
+                              opacity=".75"
+                              d="M1 1l4 4 4-4"
+                            />
+                          </svg>
+                        </button>
+
+                        <el-menu
+                          anchor="bottom end"
+                          popover
+                          class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+                        >
+                          <div class="p-6 space-y-2">
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Overview</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                            >
+                              Pricing</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Marketplace</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Features</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Integrations</a
+                            >
+                          </div>
+                        </el-menu>
+                      </el-dropdown>
+                    </li>
+                    <!--  -->
+                    <li>
+                      <el-dropdown>
+                        <button
+                          class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
+                        >
+                          Company
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="10"
+                            height="7"
+                          >
+                            <path
+                              fill="none"
+                              stroke="#FFF"
+                              stroke-width="2"
+                              opacity=".75"
+                              d="M1 1l4 4 4-4"
+                            />
+                          </svg>
+                        </button>
+
+                        <el-menu
+                          anchor="bottom end"
+                          popover
+                          class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+                        >
+                          <div class="p-6 space-y-2">
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >About</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Team</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Blog</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Careers</a
+                            >
+                          </div>
+                        </el-menu>
+                      </el-dropdown>
+                    </li>
+                    <!--  -->
+                    <li>
+                      <el-dropdown>
+                        <button
+                          class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
+                        >
+                          Connect
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="10"
+                            height="7"
+                          >
+                            <path
+                              fill="none"
+                              stroke="#FFF"
+                              stroke-width="2"
+                              opacity=".75"
+                              d="M1 1l4 4 4-4"
+                            />
+                          </svg>
+                        </button>
+
+                        <el-menu
+                          anchor="bottom end"
+                          popover
+                          class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+                        >
+                          <div class="p-6 space-y-2">
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Contact</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >Newsletter</a
+                            >
+                            <a
+                              href="#"
+                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                              >LinkedIn</a
+                            >
+                          </div>
+                        </el-menu>
+                      </el-dropdown>
+                    </li>
+                    <!--  -->
+                  </ul>
+                </nav>
+              </div>
+              <div class="space-x-6 hidden lg:block">
+                <span class="cursor-pointer font-medium text-white/85"
+                  >Login</span
+                >
+                <span
+                  class="cursor-pointer bg-white font-medium px-8 py-3 rounded-full text-[hsl(353,100%,62%)] hover:bg-[hsl(355,100%,74%)] hover:text-white"
+                  >Sign Up</span
+                >
+              </div>
+              <div class="lg:hidden">
+                <img
+                  id="hamburger"
+                  onclick="toggleNav()"
+                  class="cursor-pointer block"
+                  src="images/icon-hamburger.svg"
+                  alt=""
+                />
+                <img
+                  id="closeIcon"
+                  onclick="toggleNav()"
+                  class="cursor-pointer hidden"
+                  src="images/icon-close.svg"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="text-center space-y-4 md:space-y-8">
+              <h1 class="text-4xl md:text-6xl font-light">
+                A modern publishing platform
+              </h1>
+              <p class="tracking-wider text-lg md:text-xl text-white/80">
+                Grow your audience and build your online brand
+              </p>
+              <div class="space-x-3 font-[Ubuntu] mt-10 md:mt-0">
+                <button
+                  class="cursor-pointer bg-white text-[hsl(13,100%,72%)] rounded-full font-bold py-3 px-6 hover:bg-[hsl(355,100%,74%)] hover:text-white"
+                >
+                  Start for Free
+                </button>
+                <button
+                  class="cursor-pointer border border-white rounded-full font-bold py-3 px-6 hover:bg-white hover:text-[hsl(13,100%,72%)]"
+                >
+                  Learn More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  -->
+    <div class="overflow-hidden my-16 mx-8 md:mx-0">
+      <div class="grid md:grid-cols-2 items-center">
+        <div
+          class="max-w-xl md:pr-5 mx-auto order-2 md:order-1 text-center md:text-start mb-28 md:mb-0 md:not-[]:ml-8 xl:ml-28"
+        >
+          <div class="md:text-right mb-20 md:-mr-40 text-4xl">
+            <h1 class="text-[hsl(208,49%,24%)] font-semibold">
+              Designed for the future
+            </h1>
+          </div>
+
+          <h2 class="text-[hsl(208,49%,24%)] mb-7 text-3xl font-semibold">
+            Introducing an extensible editor
+          </h2>
+          <p
+            class="text-[hsl(207,13%,34%)] mb-14 tracking-wide leading-7 md:leading-6 md:tracking-wider"
+          >
+            Blogr features an exceedingly intuitive interface which lets you
+            focus on one thing: creating content. The editor supports management
+            of multiple blogs and allows easy manipulation of embeds such as
+            images, videos, and Markdown. Extensibility with plugins and themes
+            provide easy ways to add functionality or change the looks of a
+            blog.
+          </p>
+
+          <h2 class="text-[hsl(208,49%,24%)] mb-7 text-3xl font-semibold">
+            Robust content management
+          </h2>
+          <p
+            class="text-[hsl(207,13%,34%)] mb-14 tracking-wide leading-7 md:leading-6 md:tracking-wider"
+          >
+            Flexible content management enables users to easily move through
+            posts. Increase the usability of your blog by adding customized
+            categories, sections, format, or flow. With this functionality,
+            you’re in full control.
+          </p>
+        </div>
+        <div class="md:-mr-[280px] order-1 md:order-2">
+          <img
+            class="hidden md:block"
+            src="images/illustration-editor-desktop.svg"
+            alt=""
+          />
+          <img
+            class="md:hidden"
+            src="images/illustration-editor-mobile.svg"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <!--  -->
+    <div class="relative">
+      <div
+        class="bg-gradient-to-r from-[hsl(237,17%,21%)] to-[hsl(237,23%,31%)] overflow-hidden h-[80vh] md:h-[410px] rounded-bl-[80px] rounded-tr-[80px]"
+      >
+        <div class="relative -top-[100px] md:-top-[350px] lg:-top-[500px] md:-left-[215px]">
+          <img src="images/bg-pattern-circles.svg" alt="" />
+        </div>
+      </div>
+      <div class="absolute inset-0 -top-[150px] md:top-[0px] lg:-top-16">
+        <div class="max-w-6xl mx-8 xl:mx-auto">
+          <div class="grid md:grid-cols-2 items-center">
+            <div><img src="images/illustration-phones.svg" alt="" /></div>
+            <div class="text-white text-center md:text-start">
+              <h1 class="text-4xl mb-7 font-semibold">
+                State of the Art Infrastructure
+              </h1>
+              <p class="text-white/80 tracking-wider font-light">
+                With reliability and speed in mind, worldwide data centers
+                provide the backbone for ultra-fast connectivity. This ensures
+                your site will load instantly, no matter where your readers are,
+                keeping your site competitive.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  -->
+    <div class="grid md:grid-cols-2 items-center my-24 mx-8 md:mx-0">
+      <div class="md:-ml-[280px]">
+        <img
+          class="hidden md:block"
+          src="images/illustration-laptop-desktop.svg"
+          alt=""
+        />
+        <img
+          class="md:hidden"
+          src="images/illustration-laptop-mobile.svg"
+          alt=""
+        />
+      </div>
+      <div class="max-w-xl md:pr-5 text-center md:text-start mt-10 md:mt-0 md:mr-8 xl:mr-0">
+        <h1 class="text-[hsl(208,49%,24%)] mb-7 text-3xl font-semibold">
+          Free, open, simple
+        </h1>
+        <p
+          class="text-[hsl(207,13%,34%)] mb-14 leading-7 md:leading-6 tracking-wide md:tracking-wider"
+        >
+          Blogr is a free and open source application backed by a large
+          community of helpful developers. It supports features such as code
+          syntax highlighting, RSS feeds, social media integration, third-party
+          commenting tools, and works seamlessly with Google Analytics. The
+          architecture is clean and is relatively easy to learn.
+        </p>
+
+        <h1 class="text-[hsl(208,49%,24%)] mb-7 text-3xl font-semibold">
+          Powerful tooling
+        </h1>
+        <p
+          class="text-[hsl(207,13%,34%)] leading-7 md:leading-6 tracking-wide md:tracking-wider"
+        >
+          Batteries included. We built a simple and straightforward CLI tool
+          that makes customization and deployment a breeze, but capable of
+          producing even the most complicated sites.
+        </p>
+      </div>
+    </div>
+    <!--  -->
+    <footer
+      class="font-[Ubuntu] bg-[hsl(240,10%,16%)] py-14 mt-10 text-white rounded-tr-[80px]"
+    >
+      <div class="max-w-6xl mx-8 xl:mx-auto">
+        <div
+          class="grid md:grid-cols-4 text-center md:text-start space-y-10 md:space-y-0"
+        >
+          <div class="flex justify-center md:block">
+            <img src="images/logo.svg" alt="" />
+          </div>
+          <div>
+            <h1 class="mb-7 font-medium">Product</h1>
+            <ul class="space-y-2 text-white/80">
+              <li class="hover:underline cursor-pointer">Overview</li>
+              <li class="hover:underline cursor-pointer">Pricing</li>
+              <li class="hover:underline cursor-pointer">Marketplace</li>
+              <li class="hover:underline cursor-pointer">Features</li>
+              <li class="hover:underline cursor-pointer">Integrations</li>
+            </ul>
+          </div>
+          <!--  -->
+          <div>
+            <h1 class="mb-7 font-medium">Company</h1>
+            <ul class="space-y-2 text-white/80">
+              <li class="hover:underline cursor-pointer">About</li>
+              <li class="hover:underline cursor-pointer">Team</li>
+              <li class="hover:underline cursor-pointer">Blog</li>
+              <li class="hover:underline cursor-pointer">Careers</li>
+            </ul>
+          </div>
+          <!--  -->
+          <div>
+            <h1 class="mb-7 font-medium">Connect</h1>
+            <ul class="space-y-2 text-white/80">
+              <li class="hover:underline cursor-pointer">Contact</li>
+              <li class="hover:underline cursor-pointer">Newsletter</li>
+              <li class="hover:underline cursor-pointer">LinkedIn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Olusoyemi Oluwatimilehin</a>.
+    </div>
+<!-- mobile mav -->
+    <section class="hidden" id="mobileMenu">
+      <div class="absolute inset-0 top-32 mx-8">
+        <div
+          class="bg-white text-[hsl(208,49%,24%)] font-semibold text-center rounded-lg p-5 space-y-5"
+        >
+          <div class="dropdown">
+            <h1 class="cursor-pointer">
+              Product
+              <img
+                id="arrowIcon"
+                class="inline transition-transform duration-300"
+                src="images/icon-arrow-dark.svg"
+                alt=""
+              />
+            </h1>
+
+            <div class="bg-[hsl(207,13%,34%)]/5 hidden rounded p-5 space-y-4">
+              <p>Overview</p>
+              <p>Pricing</p>
+              <p>Marketplace</p>
+              <p>Features</p>
+              <p>Integrations</p>
+            </div>
+          </div>
+
+          <div class="dropdown">
+            <h1 class="cursor-pointer">
+              Company
+              <img
+                id="arrowIcon"
+                class="inline transition-transform duration-300"
+                src="images/icon-arrow-dark.svg"
+                alt=""
+              />
+            </h1>
+
+            <div
+              id="menu"
+              class="bg-[hsl(207,13%,34%)]/5 hidden rounded p-5 space-y-4"
+            >
+              <p>About</p>
+              <p>Team</p>
+              <p>Blog</p>
+              <p>Careers</p>
+            </div>
+          </div>
+          <div class="dropdown">
+            <h1 class="cursor-pointer">
+              Connect
+              <img
+                id="arrowIcon"
+                class="inline transition-transform duration-300"
+                src="images/icon-arrow-dark.svg"
+                alt=""
+              />
+            </h1>
+            <div
+              id="menu"
+              class="bg-[hsl(207,13%,34%)]/5 hidden rounded p-5 space-y-4"
+            >
+              <p>Contact</p>
+              <p>Newsletter</p>
+              <p>LinkedIn</p>
+            </div>
+          </div>
+          <hr class="border-t-[hsl(207,13%,34%)]/5" />
+          <div class="grid justify-center gap-4">
+            <button>Login</button>
+            <button
+              class="inline bg-gradient-to-r from-[hsl(13,100%,72%)] to-[hsl(353,100%,62%)] text-white px-8 py-3 rounded-full"
+            >
+              Sign Up
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script>
+      document.querySelectorAll(".dropdown").forEach((dropdown) => {
+        const btn = dropdown.querySelector("h1");
+        const menu = dropdown.querySelector("div");
+        const arrow = dropdown.querySelector("img");
+
+        btn.addEventListener("click", () => {
+          menu.classList.toggle("hidden");
+          arrow.classList.toggle("rotate-180");
+        });
+      });
+      // 
+      function toggleNav() {
+        const hamburger = document.getElementById("hamburger");
+        const closeIcon = document.getElementById("closeIcon");
+
+        hamburger.classList.toggle("hidden");
+        closeIcon.classList.toggle("hidden");
+
+        const mobileMenu = document.getElementById("mobileMenu");
+        if (mobileMenu) {
+          mobileMenu.classList.toggle("hidden");
+        }
+      }
+    </script>
+  </body>
+</html>
