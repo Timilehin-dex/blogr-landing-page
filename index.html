@@ -34,6 +34,202 @@
     ></script>
   </head>
   <body class="overflow-x-hidden font-[Overpass]">
+    <header
+      id="navbar"
+      class="fixed inset-0 z-50 h-fit transition duration-300"
+    >
+      <div class="max-w-6xl mx-8 xl:mx-auto py-10">
+        <div class="flex justify-between items-center font-[Ubuntu]">
+          <div class="flex items-center">
+            <img class="mr-16" src="images/logo.svg" alt="" />
+            <nav class="hidden lg:block">
+              <ul class="flex space-x-8">
+                <li>
+                  <el-dropdown>
+                    <button
+                      class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
+                    >
+                      Product
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="10"
+                        height="7"
+                      >
+                        <path
+                          fill="none"
+                          stroke="#FFF"
+                          stroke-width="2"
+                          opacity=".75"
+                          d="M1 1l4 4 4-4"
+                        />
+                      </svg>
+                    </button>
+
+                    <el-menu
+                      anchor="bottom end"
+                      popover
+                      class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+                    >
+                      <div class="p-6 space-y-2">
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Overview</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                        >
+                          Pricing</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Marketplace</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Features</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Integrations</a
+                        >
+                      </div>
+                    </el-menu>
+                  </el-dropdown>
+                </li>
+                <!--  -->
+                <li>
+                  <el-dropdown>
+                    <button
+                      class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
+                    >
+                      Company
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="10"
+                        height="7"
+                      >
+                        <path
+                          fill="none"
+                          stroke="#FFF"
+                          stroke-width="2"
+                          opacity=".75"
+                          d="M1 1l4 4 4-4"
+                        />
+                      </svg>
+                    </button>
+
+                    <el-menu
+                      anchor="bottom end"
+                      popover
+                      class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+                    >
+                      <div class="p-6 space-y-2">
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >About</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Team</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Blog</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Careers</a
+                        >
+                      </div>
+                    </el-menu>
+                  </el-dropdown>
+                </li>
+                <!--  -->
+                <li>
+                  <el-dropdown>
+                    <button
+                      class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
+                    >
+                      Connect
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="10"
+                        height="7"
+                      >
+                        <path
+                          fill="none"
+                          stroke="#FFF"
+                          stroke-width="2"
+                          opacity=".75"
+                          d="M1 1l4 4 4-4"
+                        />
+                      </svg>
+                    </button>
+
+                    <el-menu
+                      anchor="bottom end"
+                      popover
+                      class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
+                    >
+                      <div class="p-6 space-y-2">
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Contact</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >Newsletter</a
+                        >
+                        <a
+                          href="#"
+                          class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
+                          >LinkedIn</a
+                        >
+                      </div>
+                    </el-menu>
+                  </el-dropdown>
+                </li>
+                <!--  -->
+              </ul>
+            </nav>
+          </div>
+          <div class="space-x-6 hidden lg:block">
+            <span class="cursor-pointer font-medium text-white/85">Login</span>
+            <span
+              class="cursor-pointer bg-white font-medium px-8 py-3 rounded-full text-[hsl(353,100%,62%)] hover:bg-[hsl(355,100%,74%)] hover:text-white"
+              >Sign Up</span
+            >
+          </div>
+          <div class="lg:hidden">
+            <img
+              id="hamburger"
+              onclick="toggleNav()"
+              class="cursor-pointer block"
+              src="images/icon-hamburger.svg"
+              alt=""
+            />
+            <img
+              id="closeIcon"
+              onclick="toggleNav()"
+              class="cursor-pointer hidden"
+              src="images/icon-close.svg"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </header>
     <!--  -->
     <div>
       <div
@@ -57,8 +253,10 @@
             />
           </svg>
         </div>
-        
-        <div class="absolute inset-0 visible lg:invisible -top-[250px] -left-[340px] md:-left-[250px]">
+
+        <div
+          class="absolute inset-0 visible lg:invisible -top-[250px] -left-[340px] md:-left-[250px]"
+        >
           <svg
             width="1324"
             height="1323"
@@ -80,201 +278,8 @@
           </svg>
         </div>
         <!--  -->
-        <div class="relative">
-          <div class="text-white max-w-6xl mx-8 xl:mx-auto pt-14 pb-20">
-            <div
-              class="flex justify-between items-center mb-32 md:mb-20 font-[Ubuntu]"
-            >
-              <div class="flex items-center">
-                <img class="mr-16" src="images/logo.svg" alt="" />
-                <nav class="hidden lg:block">
-                  <ul class="flex space-x-8">
-                    <li>
-                      <el-dropdown>
-                        <button
-                          class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
-                        >
-                          Product
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="10"
-                            height="7"
-                          >
-                            <path
-                              fill="none"
-                              stroke="#FFF"
-                              stroke-width="2"
-                              opacity=".75"
-                              d="M1 1l4 4 4-4"
-                            />
-                          </svg>
-                        </button>
-
-                        <el-menu
-                          anchor="bottom end"
-                          popover
-                          class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
-                        >
-                          <div class="p-6 space-y-2">
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Overview</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                            >
-                              Pricing</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Marketplace</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Features</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Integrations</a
-                            >
-                          </div>
-                        </el-menu>
-                      </el-dropdown>
-                    </li>
-                    <!--  -->
-                    <li>
-                      <el-dropdown>
-                        <button
-                          class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
-                        >
-                          Company
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="10"
-                            height="7"
-                          >
-                            <path
-                              fill="none"
-                              stroke="#FFF"
-                              stroke-width="2"
-                              opacity=".75"
-                              d="M1 1l4 4 4-4"
-                            />
-                          </svg>
-                        </button>
-
-                        <el-menu
-                          anchor="bottom end"
-                          popover
-                          class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
-                        >
-                          <div class="p-6 space-y-2">
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >About</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Team</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Blog</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Careers</a
-                            >
-                          </div>
-                        </el-menu>
-                      </el-dropdown>
-                    </li>
-                    <!--  -->
-                    <li>
-                      <el-dropdown>
-                        <button
-                          class="cursor-pointer inline-flex w-full justify-center items-center gap-x-1 text-white/85 hover:text-white font-semibold hover:underline"
-                        >
-                          Connect
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="10"
-                            height="7"
-                          >
-                            <path
-                              fill="none"
-                              stroke="#FFF"
-                              stroke-width="2"
-                              opacity=".75"
-                              d="M1 1l4 4 4-4"
-                            />
-                          </svg>
-                        </button>
-
-                        <el-menu
-                          anchor="bottom end"
-                          popover
-                          class="w-40 origin-top-right rounded-md bg-white outline-1 -outline-offset-1 outline-white/10 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in"
-                        >
-                          <div class="p-6 space-y-2">
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Contact</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >Newsletter</a
-                            >
-                            <a
-                              href="#"
-                              class="block text-[hsl(207,13%,34%)] hover:text-[hsl(240,10%,16%)] hover:font-semibold"
-                              >LinkedIn</a
-                            >
-                          </div>
-                        </el-menu>
-                      </el-dropdown>
-                    </li>
-                    <!--  -->
-                  </ul>
-                </nav>
-              </div>
-              <div class="space-x-6 hidden lg:block">
-                <span class="cursor-pointer font-medium text-white/85"
-                  >Login</span
-                >
-                <span
-                  class="cursor-pointer bg-white font-medium px-8 py-3 rounded-full text-[hsl(353,100%,62%)] hover:bg-[hsl(355,100%,74%)] hover:text-white"
-                  >Sign Up</span
-                >
-              </div>
-              <div class="lg:hidden">
-                <img
-                  id="hamburger"
-                  onclick="toggleNav()"
-                  class="cursor-pointer block"
-                  src="images/icon-hamburger.svg"
-                  alt=""
-                />
-                <img
-                  id="closeIcon"
-                  onclick="toggleNav()"
-                  class="cursor-pointer hidden"
-                  src="images/icon-close.svg"
-                  alt=""
-                />
-              </div>
-            </div>
+        <div class="relative grid place-content-center h-full">
+          <div class="text-white max-w-6xl mx-8 xl:mx-auto">
             <div class="text-center space-y-4 md:space-y-8">
               <h1 class="text-4xl md:text-6xl font-light">
                 A modern publishing platform
@@ -474,9 +479,9 @@
     </div>
     <!-- mobile mav -->
     <section class="hidden" id="mobileMenu">
-      <div class="absolute inset-0 top-32 mx-8">
+      <div class="fixed inset-0 h-screen bg-black/50">
         <div
-          class="bg-white text-[hsl(208,49%,24%)] font-semibold text-center rounded-lg p-5 space-y-5"
+          class="bg-white text-[hsl(208,49%,24%)] font-semibold text-center rounded-lg p-5 space-y-5 mx-8 mt-32"
         >
           <div class="dropdown">
             <h1 class="cursor-pointer">
@@ -551,6 +556,24 @@
       </div>
     </section>
     <script>
+      const navbar = document.getElementById("navbar");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 10) {
+          navbar.classList.add(
+            "bg-[hsl(13,100%,72%)]",
+            "backdrop-blur-md",
+            "shadow-lg"
+          );
+        } else {
+          navbar.classList.remove(
+            "bg-[hsl(13,100%,72%)]",
+            "backdrop-blur-md",
+            "shadow-lg"
+          );
+        }
+      });
+
       document.querySelectorAll(".dropdown").forEach((dropdown) => {
         const btn = dropdown.querySelector("h1");
         const menu = dropdown.querySelector("div");
